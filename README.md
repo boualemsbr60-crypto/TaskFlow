@@ -14,3 +14,6 @@ A lightweight Android daily organizer built with Kotlin and Jetpack Compose.
 GitHub Actions builds a debug APK on every push to the default branch and can be started manually from the Actions tab.
 
 Application ID: `com.taskflow.app`
+
+
+Build configuration checked and refreshed for the first TaskFlow APK build.
